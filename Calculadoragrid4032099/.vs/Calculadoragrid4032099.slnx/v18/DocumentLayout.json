@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Yanira\\Desktop\\practica8_4032099\\Calculadoragrid4032099\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{329572C5-5229-CAFF-FF70-607E00D0D37D}|Calculadoragrid4032099\\Calculadoragrid4032099.csproj|c:\\users\\yanira\\desktop\\practica8_4032099\\calculadoragrid4032099\\calculadoragrid4032099\\newpage1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{329572C5-5229-CAFF-FF70-607E00D0D37D}|Calculadoragrid4032099\\Calculadoragrid4032099.csproj|solutionrelative:calculadoragrid4032099\\newpage1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{329572C5-5229-CAFF-FF70-607E00D0D37D}|Calculadoragrid4032099\\Calculadoragrid4032099.csproj|c:\\users\\yanira\\desktop\\practica8_4032099\\calculadoragrid4032099\\calculadoragrid4032099\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{329572C5-5229-CAFF-FF70-607E00D0D37D}|Calculadoragrid4032099\\Calculadoragrid4032099.csproj|solutionrelative:calculadoragrid4032099\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Yanira\\Desktop\\practica8_4032099\\Calculadoragrid4032099\\Calculadoragrid4032099\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Calculadoragrid4032099\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Yanira\\Desktop\\practica8_4032099\\Calculadoragrid4032099\\Calculadoragrid4032099\\App.xaml.cs",
+              "RelativeToolTip": "Calculadoragrid4032099\\App.xaml.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T15:41:29.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NewPage1.xaml",
+              "DocumentMoniker": "C:\\Users\\Yanira\\Desktop\\practica8_4032099\\Calculadoragrid4032099\\Calculadoragrid4032099\\NewPage1.xaml",
+              "RelativeDocumentMoniker": "Calculadoragrid4032099\\NewPage1.xaml",
+              "ToolTip": "C:\\Users\\Yanira\\Desktop\\practica8_4032099\\Calculadoragrid4032099\\Calculadoragrid4032099\\NewPage1.xaml",
+              "RelativeToolTip": "Calculadoragrid4032099\\NewPage1.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-07-09T15:40:44.108Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

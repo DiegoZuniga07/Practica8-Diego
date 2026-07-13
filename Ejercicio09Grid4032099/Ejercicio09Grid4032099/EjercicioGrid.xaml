@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ejercicio09Grid4032099.EjercicioGrid"
+             Title="EjercicioGrid">
+    <VerticalStackLayout>
+        <Label
+        Text="EjemploGrid"
+        VerticalOptions="Center"
+        HorizontalOptions="Center" />
+
+        <Grid RowSpacing="6" ColumnSpacing="6">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="100"></RowDefinition>
+                <RowDefinition Height="100"></RowDefinition>
+                <RowDefinition Height="100"></RowDefinition>
+                <RowDefinition Height="100"></RowDefinition>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+
+            <Image Source="dotnet_bot.png" Grid.Row="0" Grid.Column="0" Aspect="AspectFill" BackgroundColor="#F26A41"/>
+            <Image Source="dotnet_bot.png" Grid.Row="0" Grid.Column="1" Aspect="AspectFill" BackgroundColor="#48A1EE"/>
+            <Image Source="dotnet_bot.png" Grid.Row="1" Grid.Column="0" Aspect="AspectFill" BackgroundColor="#299D6D"/>
+            <Image Source="dotnet_bot.png" Grid.Row="1" Grid.Column="1" Aspect="AspectFill" BackgroundColor="#ABB75D"/>
+
+            <Image Source="dotnet_bot.png" Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="2" Aspect="AspectFill" BackgroundColor="#C9CB47"/>
+
+            <Label Text="INDEL"
+               Grid.Row="3" Grid.Column="0" Grid.ColumnSpan="2"
+               BackgroundColor="#48A1EE"
+               TextColor="White"
+               HorizontalTextAlignment="Center"
+               VerticalTextAlignment="Center"/>
+
+        </Grid>
+
+    </VerticalStackLayout>
+</ContentPage>
